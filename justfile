@@ -23,7 +23,7 @@ upgrade:
     brew update --quiet
     brew outdated
     -brew upgrade --quiet --yes
-    # Gatekeeper blocks the unnotarized binary the gcloud-cli cask ships
+    @# Gatekeeper blocks the unnotarized binary the gcloud-cli cask ships
     xattr -dr com.apple.quarantine "$(brew --prefix)/share/google-cloud-sdk/bin/gcloud-crc32c"
     brew cleanup --quiet
     uv tool upgrade --all

@@ -150,8 +150,6 @@ brew "uv"
 brew "vhs"
 # Vi 'workalike' with many additional features
 brew "vim"
-# Tool for creating isolated virtual python environments
-brew "virtualenv", link: false
 # Internet file retriever
 brew "wget"
 # Linter for YAML files

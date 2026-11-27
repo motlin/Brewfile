@@ -201,8 +201,6 @@ cask "font-source-code-pro"
 cask "gcloud-cli"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
-# Web browser
-cask "google-chrome"
 # Graphically shows disk usage within a file system
 cask "grandperspective"
 # Automated organisation

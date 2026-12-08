@@ -138,6 +138,8 @@ brew "shfmt"
 brew "signal-cli"
 # Opinionated Lua code formatter
 brew "stylua"
+# Easiest, most secure way to use WireGuard and 2FA
+brew "tailscale"
 # Feature-rich console based todo list manager
 brew "task"
 # Display directories as trees (with optional color/HTML output)
@@ -260,7 +262,6 @@ mas "AutoMounter", id: 1160435653
 mas "Duplicate File Finder", id: 1032755628
 mas "GarageBand", id: 682658836
 mas "iA Writer", id: 775737590
-mas "Tailscale", id: 1475387142
 mas "Things", id: 904280696
 mas "Windows App", id: 1295203466
 mas "Xcode", id: 497799835
